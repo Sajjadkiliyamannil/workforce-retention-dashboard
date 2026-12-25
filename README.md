@@ -1,4 +1,4 @@
-# Workforce Retention Intelligence Dashboard
+# Workforce Retention Dashboard
 
 An Excel project that finds who leaves a company, when, and why, so retention efforts can focus on the riskiest groups.
 
@@ -37,7 +37,7 @@ IBM HR Analytics Employee Attrition dataset (Kaggle): 1,470 employees, 35 column
 - The simulation re-runs on every recalculation, so bar heights vary slightly; the shape and the range stay stable.
 
 ## How to use
-Download `Workforce_Retention_Intelligence.xlsx`, open it in Excel, and start on the **Dashboard** sheet. The slicers on the left filter the overtime, tenure, job role and risk group charts.
+Download Workforce_Retention_Dashboard.xlsx, open it in Excel, and start on the **Dashboard** sheet. The slicers on the left filter the overtime, tenure, job role and risk group charts.
 
 ## Author
 Sajjad Kiliyamannil
